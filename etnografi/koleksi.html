@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksi Kerajinan — EtnoCraft Papua</title>
+  <meta name="description" content="Jelajahi koleksi lengkap kerajinan tangan asli Papua: Noken, Mahkota, Mutiara, Patung Asmat, dan Tifa dari pengrajin lokal terbaik.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-fade">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fa-solid fa-gem gold-accent"></i>
+        <span class="logo-text">ETNO<span class="highlight">CRAFT</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Beranda</a>
+        <a href="koleksi.html" class="nav-link active"><i class="fa-solid fa-store"></i> Koleksi</a>
+        <a href="sejarah.html" class="nav-link"><i class="fa-solid fa-book-open"></i> Sejarah</a>
+        <a href="tentang.html" class="nav-link"><i class="fa-solid fa-circle-info"></i> Tentang Kami</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-toggle-btn" aria-label="Keranjang">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge hidden" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-tag"><i class="fa-solid fa-store"></i> Koleksi Produk</div>
+    <h1 class="page-hero-title">Galeri Kerajinan Papua</h1>
+    <p class="page-hero-sub">Temukan ratusan produk kerajinan tangan autentik Papua, dari Noken tradisional hingga perhiasan Mutiara Raja Ampat yang memukau.</p>
+  </div>
+
+  <!-- MAIN CATALOG -->
+  <section class="section">
+    <div class="section-inner">
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="search-input" placeholder="Cari nama produk kerajinan...">
+        </div>
+        <div class="cat-tabs" id="cat-tabs">
+          <button class="cat-btn active" data-cat="all">Semua</button>
+          <button class="cat-btn" data-cat="Tas">Tas (Noken)</button>
+          <button class="cat-btn" data-cat="Aksesoris">Aksesoris</button>
+          <button class="cat-btn" data-cat="Perhiasan">Perhiasan</button>
+          <button class="cat-btn" data-cat="Pajangan">Pajangan</button>
+          <button class="cat-btn" data-cat="Alat Musik">Alat Musik</button>
+        </div>
+        <div class="sort-wrapper">
+          <label for="sort-select"><i class="fa-solid fa-arrow-down-wide-short"></i></label>
+          <select id="sort-select">
+            <option value="default">Default</option>
+            <option value="price-low">Harga: Termurah</option>
+            <option value="price-high">Harga: Termahal</option>
+            <option value="rating">Rating Tertinggi</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid"></div>
+      <div class="empty-state hidden" id="no-products-state">
+        <i class="fa-regular fa-folder-open"></i>
+        <h3>Produk Tidak Ditemukan</h3>
+        <p>Maaf, tidak ada produk yang cocok. Coba kata kunci atau kategori lain.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fa-solid fa-gem"></i><span>ETNO<span class="highlight">CRAFT</span></span></div>
+          <p class="footer-tagline">Melestarikan warisan budaya Papua melalui kerajinan tangan autentik yang dibuat dengan penuh cinta.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="koleksi.html">Koleksi Produk</a></li>
+            <li><a href="sejarah.html">Sejarah</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="#">Tas (Noken)</a></li>
+            <li><a href="#">Aksesoris Adat</a></li>
+            <li><a href="#">Perhiasan</a></li>
+            <li><a href="#">Pajangan</a></li>
+            <li><a href="#">Alat Musik</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">📍 Jayapura, Papua</a></li>
+            <li><a href="#">📞 +62 812-3456-7890</a></li>
+            <li><a href="#">✉️ info@etnocraft.id</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <strong>EtnoCraft</strong>. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Keranjang Anda</h3>
+      <button class="cart-close" id="cart-close-btn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-list">
+      <div class="cart-empty" id="cart-empty-msg">
+        <i class="fa-regular fa-basket-shopping"></i>
+        <p>Keranjang Kosong</p>
+        <span>Tambahkan produk dari galeri.</span>
+      </div>
+    </div>
+    <div class="cart-sidebar-footer" id="cart-footer" style="display:none;">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span class="cart-total-price" id="cart-total-amount">Rp 0</span>
+      </div>
+
+      <div class="cart-payment-feature">
+        <p class="payment-title">Pilih Pembayaran:</p>
+        <div class="payment-grid">
+          <label class="pay-btn">
+            <input type="radio" name="cart-pay" value="Transfer Bank" checked>
+            <div class="pay-content">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>Transfer</span>
+            </div>
+          </label>
+          <label class="pay-btn">
+            <input type="radio" name="cart-pay" value="E-Wallet">
+            <div class="pay-content">
+              <i class="fa-solid fa-wallet"></i>
+              <span>E-Wallet</span>
+            </div>
+          </label>
+          <label class="pay-btn">
+            <input type="radio" name="cart-pay" value="COD">
+            <div class="pay-content">
+              <i class="fa-solid fa-money-bill-wave"></i>
+              <span>COD</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-checkout" id="checkout-btn">
+        <i class="fa-solid fa-credit-card"></i> Bayar & Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-box modal-box-lg">
+      <button class="modal-close-btn" id="product-modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-split">
+        <div class="modal-split-img"><img src="images/noken.png" alt="" id="modal-product-img"></div>
+        <div class="modal-split-info">
+          <div class="modal-category-tag" id="modal-category">KATEGORI</div>
+          <h2 class="modal-product-title" id="modal-name">Nama Produk</h2>
+          <div class="modal-rating-row">
+            <div class="stars-row" id="modal-stars"></div>
+            <span class="modal-rating-text" id="modal-rating-text">4.8 (0 ulasan)</span>
+          </div>
+          <div class="modal-price-box">
+            <span class="modal-price-label">Harga</span>
+            <div class="modal-price" id="modal-price">Rp 0</div>
+          </div>
+          <div class="modal-desc-box">
+            <h4>Deskripsi & Makna Budaya:</h4>
+            <p id="modal-desc">-</p>
+          </div>
+          <div class="modal-actions">
+            <button class="btn-modal-cart" id="modal-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Tambah ke Keranjang</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-reviews">
+        <h3><i class="fa-solid fa-star"></i> Ulasan Pembeli</h3>
+        <div id="modal-reviews-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal-box modal-box-md">
+      <button class="modal-close-btn" id="checkout-modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="checkout-header">
+        <h2><i class="fa-solid fa-truck-fast"></i> Formulir Pemesanan</h2>
+        <p>Lengkapi informasi pengiriman untuk menyelesaikan pesanan Anda.</p>
+      </div>
+      <form id="checkout-form">
+        <div class="checkout-body">
+          <div class="order-summary-box">
+            <h4>Ringkasan Pesanan:</h4>
+            <div id="checkout-items-summary"></div>
+            <div class="summary-total-row">
+              <span>Total Pembayaran:</span>
+              <strong id="checkout-summary-total">Rp 0</strong>
+            </div>
+          </div>
+          <div class="form-section-title"><i class="fa-solid fa-user"></i> Data Pelanggan</div>
+          <div class="form-group">
+            <label for="cust-name">Nama Lengkap <span class="required">*</span></label>
+            <input type="text" id="cust-name" placeholder="Masukkan nama lengkap" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cust-phone">Nomor WA/Telepon <span class="required">*</span></label>
+              <input type="tel" id="cust-phone" placeholder="08xxxxxxxxxx" required>
+            </div>
+            <div class="form-group">
+              <label for="cust-shipping">Jasa Pengiriman <span class="required">*</span></label>
+              <select id="cust-shipping" required>
+                <option value="" disabled selected>Pilih Kurir</option>
+                <option value="JNE Express">JNE Express (Reguler)</option>
+                <option value="POS Indonesia">POS Indonesia (Kilat Khusus)</option>
+                <option value="SiCepat">SiCepat Cargo</option>
+                <option value="Papua Express">Papua Local Express</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-section-title"><i class="fa-solid fa-map-location-dot"></i> Alamat Pengiriman</div>
+          <div class="form-group">
+            <label for="cust-address">Alamat Lengkap <span class="required">*</span></label>
+            <textarea id="cust-address" rows="3" placeholder="Nama jalan, nomor, kecamatan, kota, provinsi..." required></textarea>
+          </div>
+          <div class="form-section-title"><i class="fa-solid fa-wallet"></i> Metode Pembayaran</div>
+          <div class="payment-methods">
+            <label class="payment-option" id="pay-opt-transfer">
+              <input type="radio" name="payment" value="Transfer Bank" class="payment-radio" checked>
+              <div class="payment-icon"><i class="fa-solid fa-building-columns"></i></div>
+              <div class="payment-text"><strong>Transfer Bank</strong><span>BCA, BNI, Mandiri, BRI</span></div>
+            </label>
+            <div>
+              <label class="payment-option" id="pay-opt-ewallet">
+                <input type="radio" name="payment" value="E-Wallet" class="payment-radio" id="radio-ewallet">
+                <div class="payment-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                <div class="payment-text"><strong>E-Wallet</strong><span>GoPay, OVO, DANA</span></div>
+              </label>
+              <div class="ewallet-options" id="ewallet-sub-options">
+                <label class="ewallet-label"><input type="radio" name="ewallet-type" value="GoPay" checked><span><i class="fa-solid fa-circle-dot" style="color:#00ADE0"></i> GoPay</span></label>
+                <label class="ewallet-label"><input type="radio" name="ewallet-type" value="OVO"><span><i class="fa-solid fa-circle-dot" style="color:#4E2A8E"></i> OVO</span></label>
+                <label class="ewallet-label"><input type="radio" name="ewallet-type" value="DANA"><span><i class="fa-solid fa-circle-dot" style="color:#1A88E0"></i> DANA</span></label>
+              </div>
+            </div>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="COD" class="payment-radio">
+              <div class="payment-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+              <div class="payment-text"><strong>COD (Bayar di Tempat)</strong><span>Bayar saat paket tiba</span></div>
+            </label>
+          </div>
+        </div>
+        <div class="checkout-footer">
+          <button type="button" class="btn-co-cancel" id="checkout-cancel-btn">Batal</button>
+          <button type="submit" class="btn-co-submit"><i class="fa-solid fa-circle-check"></i> Konfirmasi & Pesan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-box modal-box-sm">
+      <div class="success-box">
+        <div class="success-icon-circle"><i class="fa-solid fa-check"></i></div>
+        <h2 class="success-title">Pesanan Berhasil! 🎉</h2>
+        <p class="success-msg">Terima kasih! Tim kami akan segera memproses pesanan Anda.</p>
+        <div class="success-detail-box" id="success-detail-content"></div>
+        <button class="btn-success-close" id="success-close-btn"><i class="fa-solid fa-home"></i> Kembali Berbelanja</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RATING MODAL -->
+  <div class="modal-overlay" id="rating-modal">
+    <div class="modal-box modal-box-sm">
+      <button class="modal-close-btn" id="rating-modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div style="padding:32px;">
+        <h2 style="font-family:var(--font-display);font-size:1.4rem;color:var(--brown-deep);margin-bottom:6px;display:flex;align-items:center;gap:10px;"><i class="fa-solid fa-star" style="color:var(--gold)"></i> Berikan Ulasan</h2>
+        <p style="font-size:0.88rem;color:var(--text-soft);margin-bottom:24px;">Bagikan pengalaman Anda membeli produk ini.</p>
+        <form id="rating-form">
+          <input type="hidden" id="rating-product-id">
+          <input type="hidden" id="rating-order-id">
+          <div style="margin-bottom:14px;">
+            <p style="font-weight:700;color:var(--brown-deep);font-size:0.92rem;" id="rating-product-name">Nama Produk</p>
+            <p style="font-size:0.8rem;color:var(--text-muted);" id="rating-product-cat">Kategori</p>
+          </div>
+          <div style="margin-bottom:18px;">
+            <label style="font-size:0.85rem;font-weight:600;color:var(--text-mid);display:block;margin-bottom:10px;">Pilih Bintang:</label>
+            <div style="display:flex;gap:10px;" id="star-selector">
+              <span class="star-sel" data-val="1" style="font-size:1.8rem;cursor:pointer;color:var(--cream-dark);transition:color 0.2s;"><i class="fa-solid fa-star"></i></span>
+              <span class="star-sel" data-val="2" style="font-size:1.8rem;cursor:pointer;color:var(--cream-dark);transition:color 0.2s;"><i class="fa-solid fa-star"></i></span>
+              <span class="star-sel" data-val="3" style="font-size:1.8rem;cursor:pointer;color:var(--cream-dark);transition:color 0.2s;"><i class="fa-solid fa-star"></i></span>
+              <span class="star-sel" data-val="4" style="font-size:1.8rem;cursor:pointer;color:var(--cream-dark);transition:color 0.2s;"><i class="fa-solid fa-star"></i></span>
+              <span class="star-sel" data-val="5" style="font-size:1.8rem;cursor:pointer;color:var(--cream-dark);transition:color 0.2s;"><i class="fa-solid fa-star"></i></span>
+            </div>
+            <input type="hidden" id="rating-value" value="5">
+          </div>
+          <div class="form-group">
+            <label for="rating-comment">Ulasan (Opsional)</label>
+            <textarea id="rating-comment" rows="3" placeholder="Ceritakan pengalaman Anda..."></textarea>
+          </div>
+          <div style="display:flex;gap:12px;margin-top:8px;">
+            <button type="button" class="btn-co-cancel" id="rating-cancel-btn" style="flex:1;">Batal</button>
+            <button type="submit" class="btn-co-submit" style="flex:2;"><i class="fa-solid fa-paper-plane"></i> Kirim Ulasan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check" id="toast-icon"></i>
+    <span id="toast-msg">Notifikasi</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

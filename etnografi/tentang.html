@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Kami — EtnoCraft Papua</title>
+  <meta name="description" content="Kenali EtnoCraft, toko kerajinan tangan Papua yang menghubungkan pengrajin lokal dengan pembeli dari seluruh Indonesia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-fade">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fa-solid fa-gem gold-accent"></i>
+        <span class="logo-text">ETNO<span class="highlight">CRAFT</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Beranda</a>
+        <a href="koleksi.html" class="nav-link"><i class="fa-solid fa-store"></i> Koleksi</a>
+        <a href="sejarah.html" class="nav-link"><i class="fa-solid fa-book-open"></i> Sejarah</a>
+        <a href="tentang.html" class="nav-link active"><i class="fa-solid fa-circle-info"></i> Tentang Kami</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-toggle-btn" aria-label="Keranjang">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge hidden" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-tag"><i class="fa-solid fa-circle-info"></i> Tentang Kami</div>
+    <h1 class="page-hero-title">Mengenal EtnoCraft</h1>
+    <p class="page-hero-sub">Kami hadir untuk menghubungkan keindahan kerajinan tangan Papua dengan dunia, sekaligus melestarikan warisan budaya yang tak ternilai harganya.</p>
+  </div>
+
+  <!-- ABOUT 2-COL -->
+  <section class="section">
+    <div class="about-hero-2col">
+      <div class="about-img-grid">
+        <img src="images/noken.png" alt="Noken Papua" style="border-radius:var(--radius-lg);">
+        <img src="images/mahkota.png" alt="Mahkota Papua" style="border-radius:var(--radius-md);">
+        <img src="images/tifa.png" alt="Tifa Papua" style="border-radius:var(--radius-md);">
+      </div>
+      <div class="about-text-side">
+        <div class="about-badges">
+          <span class="about-badge terra"><i class="fa-solid fa-hands-holding"></i> Karya Tangan</span>
+          <span class="about-badge gold"><i class="fa-solid fa-award"></i> Warisan UNESCO</span>
+          <span class="about-badge terra"><i class="fa-solid fa-leaf"></i> Bahan Alami</span>
+        </div>
+        <h2 class="about-title">Platform Kerajinan Autentik Papua</h2>
+        <p class="about-desc">EtnoCraft adalah platform e-commerce yang didedikasikan khusus untuk kerajinan tangan etnik Papua. Kami percaya bahwa setiap produk kerajinan bukan hanya barang dagangan — ia adalah karya seni, identitas budaya, dan warisan leluhur yang layak dijaga.</p>
+        <p class="about-desc">Didirikan oleh anak-anak muda Papua yang mencintai budayanya, EtnoCraft hadir untuk memastikan bahwa mama-mama pengrajin dan para seniman lokal dapat menjangkau pasar yang lebih luas tanpa meninggalkan nilai-nilai tradisi.</p>
+        <div class="about-checklist">
+          <div class="about-check"><i class="fa-solid fa-circle-check"></i> Semua produk 100% buatan tangan asli Papua</div>
+          <div class="about-check"><i class="fa-solid fa-circle-check"></i> Menggunakan bahan alami pilihan berkualitas tinggi</div>
+          <div class="about-check"><i class="fa-solid fa-circle-check"></i> Langsung mendukung pengrajin dan komunitas lokal</div>
+          <div class="about-check"><i class="fa-solid fa-circle-check"></i> Setiap produk dilengkapi sertifikat keaslian</div>
+          <div class="about-check"><i class="fa-solid fa-circle-check"></i> Pengiriman aman ke seluruh Indonesia</div>
+        </div>
+        <a href="koleksi.html" class="btn-primary">
+          <i class="fa-solid fa-store"></i> Jelajahi Koleksi Kami
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <div class="stats-strip">
+    <div class="stats-inner">
+      <div class="stat-item"><span class="stat-number">50+</span><div class="stat-label">Produk Kerajinan</div></div>
+      <div class="stat-item"><span class="stat-number">1.200+</span><div class="stat-label">Pelanggan Puas</div></div>
+      <div class="stat-item"><span class="stat-number">30+</span><div class="stat-label">Pengrajin Mitra</div></div>
+      <div class="stat-item"><span class="stat-number">5 Kab.</span><div class="stat-label">Wilayah Papua</div></div>
+    </div>
+  </div>
+
+  <!-- VARIAN PRODUK -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">Kategori Produk</div>
+        <h2 class="section-title">Produk yang Kami Hadirkan</h2>
+        <p class="section-sub">Koleksi kerajinan kami mencakup berbagai jenis produk budaya Papua</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+          <h3 class="feature-title">Noken (Tas Rajut)</h3>
+          <p class="feature-desc">Tas tradisional Papua yang dirajut dari serat anggrek, kulit kayu, dan tanaman alami. Simbol kehidupan dan kesuburan yang diakui UNESCO.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3 class="feature-title">Mahkota Adat</h3>
+          <p class="feature-desc">Hiasan kepala etnik Papua melambangkan kehormatan dan status sosial. Dibuat dari bulu dan anyaman serat alami yang megah dan indah.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+          <h3 class="feature-title">Perhiasan Mutiara</h3>
+          <p class="feature-desc">Kalung, gelang, dan perhiasan dari mutiara asli hasil budidaya perairan laut Sorong dan Raja Ampat yang terkenal kualitasnya.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-monument"></i></div>
+          <h3 class="feature-title">Ukiran Asmat</h3>
+          <p class="feature-desc">Patung dan relief kayu legendaris dari Suku Asmat yang terkenal di dunia. Setiap karya merupakan narasi leluhur yang dipahat dengan penuh keahlian.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-drum"></i></div>
+          <h3 class="feature-title">Tifa (Alat Musik)</h3>
+          <p class="feature-desc">Alat musik pukul tradisional Papua dari kayu linggua dan kulit binatang. Jantung dari setiap ritual adat dan perayaan masyarakat Papua.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3 class="feature-title">Kerajinan Khusus</h3>
+          <p class="feature-desc">Berbagai produk kerajinan unik lainnya termasuk lukisan kulit kayu, gelang anyaman, topeng adat, dan souvenir eksklusif Papua.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISI -->
+  <section class="section" style="background:var(--cream-dark);">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">Visi & Misi</div>
+        <h2 class="section-title">Komitmen Kami</h2>
+        <p class="section-sub">Tiga pilar utama yang memandu setiap langkah EtnoCraft</p>
+      </div>
+      <div class="mission-grid">
+        <div class="mission-card">
+          <span class="mission-num">01</span>
+          <h3>Melestarikan Budaya</h3>
+          <p>Menjaga agar tradisi kerajinan tangan Papua terus hidup dan dikenal oleh generasi mendatang melalui dokumentasi, pelatihan, dan pemasaran digital.</p>
+        </div>
+        <div class="mission-card">
+          <span class="mission-num">02</span>
+          <h3>Memberdayakan Pengrajin</h3>
+          <p>Memberikan akses pasar yang lebih luas kepada mama-mama Papua dan pengrajin lokal sehingga mereka dapat hidup sejahtera dari karya tangan mereka sendiri.</p>
+        </div>
+        <div class="mission-card">
+          <span class="mission-num">03</span>
+          <h3>Menjamin Keaslian</h3>
+          <p>Memastikan setiap produk yang dijual adalah kerajinan autentik buatan tangan, bukan produksi massal, dilengkapi dengan informasi asal-usul yang transparan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="cta-banner">
+        <h2 class="cta-title">Bergabung dalam Pelestarian Budaya</h2>
+        <p class="cta-desc">Setiap kerajinan yang Anda beli adalah kontribusi nyata untuk melestarikan budaya Papua. Mari bersama kami.</p>
+        <div class="cta-btns">
+          <a href="koleksi.html" class="btn-gold"><i class="fa-solid fa-bag-shopping"></i> Belanja Sekarang</a>
+          <a href="sejarah.html" class="btn-white-outline"><i class="fa-solid fa-book-open"></i> Pelajari Sejarah</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fa-solid fa-gem"></i><span>ETNO<span class="highlight">CRAFT</span></span></div>
+          <p class="footer-tagline">Melestarikan warisan budaya Papua melalui kerajinan tangan autentik yang dibuat dengan penuh cinta.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="koleksi.html">Koleksi</a></li>
+            <li><a href="sejarah.html">Sejarah</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="koleksi.html">Tas (Noken)</a></li>
+            <li><a href="koleksi.html">Aksesoris</a></li>
+            <li><a href="koleksi.html">Perhiasan</a></li>
+            <li><a href="koleksi.html">Pajangan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">📍 Jayapura, Papua</a></li>
+            <li><a href="#">📞 +62 812-3456-7890</a></li>
+            <li><a href="#">✉️ info@etnocraft.id</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <strong>EtnoCraft</strong>. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Keranjang Anda</h3>
+      <button class="cart-close" id="cart-close-btn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-list">
+      <div class="cart-empty" id="cart-empty-msg">
+        <i class="fa-regular fa-basket-shopping"></i>
+        <p>Keranjang Kosong</p>
+        <span>Tambahkan produk dari galeri.</span>
+      </div>
+    </div>
+    <div class="cart-sidebar-footer" id="cart-footer" style="display:none;">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span class="cart-total-price" id="cart-total-amount">Rp 0</span>
+      </div>
+
+      <div class="cart-payment-feature">
+        <p class="payment-title">Pilih Pembayaran:</p>
+        <div class="payment-grid">
+          <label class="pay-btn">
+            <input type="radio" name="cart-pay" value="Transfer Bank" checked>
+            <div class="pay-content">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>Transfer</span>
+            </div>
+          </label>
+          <label class="pay-btn">
+            <input type="radio" name="cart-pay" value="E-Wallet">
+            <div class="pay-content">
+              <i class="fa-solid fa-wallet"></i>
+              <span>E-Wallet</span>
+            </div>
+          </label>
+          <label class="pay-btn">
+            <input type="radio" name="cart-pay" value="COD">
+            <div class="pay-content">
+              <i class="fa-solid fa-money-bill-wave"></i>
+              <span>COD</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <button class="btn-checkout" id="checkout-btn">
+        <i class="fa-solid fa-credit-card"></i> Bayar & Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal-box modal-box-md">
+      <button class="modal-close-btn" id="checkout-modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="checkout-header">
+        <h2><i class="fa-solid fa-truck-fast"></i> Formulir Pemesanan</h2>
+        <p>Lengkapi informasi pengiriman untuk menyelesaikan pesanan Anda.</p>
+      </div>
+      <form id="checkout-form">
+        <div class="checkout-body">
+          <div class="order-summary-box">
+            <h4>Ringkasan Pesanan:</h4>
+            <div id="checkout-items-summary"></div>
+            <div class="summary-total-row">
+              <span>Total Pembayaran:</span>
+              <strong id="checkout-summary-total">Rp 0</strong>
+            </div>
+          </div>
+          <div class="form-section-title"><i class="fa-solid fa-user"></i> Data Pelanggan</div>
+          <div class="form-group"><label for="cust-name">Nama Lengkap <span class="required">*</span></label><input type="text" id="cust-name" placeholder="Nama lengkap penerima" required></div>
+          <div class="form-row">
+            <div class="form-group"><label for="cust-phone">Nomor WA <span class="required">*</span></label><input type="tel" id="cust-phone" placeholder="08xxxxxxxxxx" required></div>
+            <div class="form-group"><label for="cust-shipping">Kurir <span class="required">*</span></label>
+              <select id="cust-shipping" required><option value="" disabled selected>Pilih Kurir</option><option value="JNE Express">JNE Express</option><option value="POS Indonesia">POS Indonesia</option><option value="SiCepat">SiCepat</option><option value="Papua Express">Papua Express</option></select>
+            </div>
+          </div>
+          <div class="form-section-title"><i class="fa-solid fa-map-location-dot"></i> Alamat</div>
+          <div class="form-group"><label for="cust-address">Alamat Lengkap <span class="required">*</span></label><textarea id="cust-address" rows="3" placeholder="Jalan, nomor, kecamatan, kota..." required></textarea></div>
+          <div class="form-section-title"><i class="fa-solid fa-wallet"></i> Pembayaran</div>
+          <div class="payment-methods">
+            <label class="payment-option"><input type="radio" name="payment" value="Transfer Bank" class="payment-radio" checked><div class="payment-icon"><i class="fa-solid fa-building-columns"></i></div><div class="payment-text"><strong>Transfer Bank</strong><span>BCA, BNI, Mandiri</span></div></label>
+            <div>
+              <label class="payment-option" id="pay-opt-ewallet"><input type="radio" name="payment" value="E-Wallet" class="payment-radio" id="radio-ewallet"><div class="payment-icon"><i class="fa-solid fa-mobile-screen"></i></div><div class="payment-text"><strong>E-Wallet</strong><span>GoPay, OVO, DANA</span></div></label>
+              <div class="ewallet-options" id="ewallet-sub-options">
+                <label class="ewallet-label"><input type="radio" name="ewallet-type" value="GoPay" checked><span><i class="fa-solid fa-circle-dot" style="color:#00ADE0"></i> GoPay</span></label>
+                <label class="ewallet-label"><input type="radio" name="ewallet-type" value="OVO"><span><i class="fa-solid fa-circle-dot" style="color:#4E2A8E"></i> OVO</span></label>
+                <label class="ewallet-label"><input type="radio" name="ewallet-type" value="DANA"><span><i class="fa-solid fa-circle-dot" style="color:#1A88E0"></i> DANA</span></label>
+              </div>
+            </div>
+            <label class="payment-option"><input type="radio" name="payment" value="COD" class="payment-radio"><div class="payment-icon"><i class="fa-solid fa-money-bill-wave"></i></div><div class="payment-text"><strong>COD</strong><span>Bayar saat tiba</span></div></label>
+          </div>
+        </div>
+        <div class="checkout-footer">
+          <button type="button" class="btn-co-cancel" id="checkout-cancel-btn">Batal</button>
+          <button type="submit" class="btn-co-submit"><i class="fa-solid fa-circle-check"></i> Konfirmasi & Pesan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-box modal-box-sm">
+      <div class="success-box">
+        <div class="success-icon-circle"><i class="fa-solid fa-check"></i></div>
+        <h2 class="success-title">Pesanan Berhasil! 🎉</h2>
+        <p class="success-msg">Terima kasih! Tim kami akan segera memproses pesanan Anda.</p>
+        <div class="success-detail-box" id="success-detail-content"></div>
+        <button class="btn-success-close" id="success-close-btn"><i class="fa-solid fa-home"></i> Kembali Berbelanja</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check" id="toast-icon"></i><span id="toast-msg">Notifikasi</span></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

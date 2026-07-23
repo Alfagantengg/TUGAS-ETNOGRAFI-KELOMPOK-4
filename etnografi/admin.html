@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — EtnoCraft Papua</title>
+  <meta name="description" content="Portal admin EtnoCraft: Kelola katalog produk kerajinan tangan asli Papua. Tambah, edit, dan hapus produk.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-fade">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fa-solid fa-gem gold-accent"></i>
+        <span class="logo-text">ETNO<span class="highlight">CRAFT</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Beranda</a>
+        <a href="koleksi.html" class="nav-link"><i class="fa-solid fa-store"></i> Koleksi</a>
+        <a href="sejarah.html" class="nav-link"><i class="fa-solid fa-book-open"></i> Sejarah</a>
+        <a href="tentang.html" class="nav-link"><i class="fa-solid fa-circle-info"></i> Tentang Kami</a>
+        <a href="admin.html" class="nav-link active"><i class="fa-solid fa-user-shield"></i> Admin</a>
+      </nav>
+      <div class="nav-actions"></div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero" style="background: linear-gradient(135deg, var(--brown-deep) 0%, var(--terracotta) 100%);">
+    <div class="page-hero-tag"><i class="fa-solid fa-user-shield"></i> Portal Admin</div>
+    <h1 class="page-hero-title">Manajemen Katalog</h1>
+    <p class="page-hero-sub">Tambah, kelola, dan hapus produk dari katalog EtnoCraft</p>
+  </div>
+
+  <!-- ADMIN SECTION -->
+  <section class="section" style="background:var(--cream-dark);">
+    <div class="section-inner" style="padding-top:60px;">
+      <div class="admin-grid">
+        <!-- Form Tambah -->
+        <div class="admin-card">
+          <div class="admin-card-header">
+            <h3><i class="fa-solid fa-plus-circle"></i> Tambah Produk Baru</h3>
+          </div>
+          <div class="admin-card-body">
+            <form id="add-product-form">
+              <div class="form-group">
+                <label for="admin-name">Nama Produk <span class="required">*</span></label>
+                <input type="text" id="admin-name" placeholder="Contoh: Noken Anggrek Premium Wamena" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="admin-price">Harga (Rp) <span class="required">*</span></label>
+                  <input type="number" id="admin-price" min="1000" placeholder="350000" required>
+                </div>
+                <div class="form-group">
+                  <label for="admin-category">Kategori <span class="required">*</span></label>
+                  <select id="admin-category" required>
+                    <option value="" disabled selected>Pilih Kategori</option>
+                    <option value="Tas">Tas (Noken)</option>
+                    <option value="Aksesoris">Aksesoris</option>
+                    <option value="Perhiasan">Perhiasan</option>
+                    <option value="Pajangan">Pajangan</option>
+                    <option value="Alat Musik">Alat Musik</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="admin-origin">Asal Daerah <span class="required">*</span></label>
+                <input type="text" id="admin-origin" placeholder="Contoh: Wamena, Jayawijaya" required>
+              </div>
+              <div class="form-group">
+                <label for="admin-desc">Deskripsi Produk <span class="required">*</span></label>
+                <textarea id="admin-desc" rows="4" placeholder="Jelaskan detail bahan, makna motif, dan asal daerah..." required></textarea>
+              </div>
+              <div class="form-group">
+                <label>Gambar Representatif</label>
+                <div class="image-picker-grid" id="image-picker">
+                  <label class="preset-item">
+                    <input type="radio" name="img-preset" value="images/noken.png" checked>
+                    <div class="preset-card"><i class="fa-solid fa-bag-shopping"></i><span>Noken</span></div>
+                  </label>
+                  <label class="preset-item">
+                    <input type="radio" name="img-preset" value="images/mahkota.png">
+                    <div class="preset-card"><i class="fa-solid fa-crown"></i><span>Mahkota</span></div>
+                  </label>
+                  <label class="preset-item">
+                    <input type="radio" name="img-preset" value="images/mutiara.png">
+                    <div class="preset-card"><i class="fa-solid fa-gem"></i><span>Mutiara</span></div>
+                  </label>
+                  <label class="preset-item">
+                    <input type="radio" name="img-preset" value="images/patung.png">
+                    <div class="preset-card"><i class="fa-solid fa-monument"></i><span>Patung</span></div>
+                  </label>
+                  <label class="preset-item">
+                    <input type="radio" name="img-preset" value="images/tifa.png">
+                    <div class="preset-card"><i class="fa-solid fa-drum"></i><span>Tifa</span></div>
+                  </label>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Atau Upload Foto Kustom</label>
+                <div class="file-upload-area">
+                  <input type="file" id="admin-file" accept="image/*">
+                  <i class="fa-solid fa-cloud-arrow-up"></i>
+                  <span>Klik atau seret gambar ke sini</span>
+                </div>
+                <div id="file-preview-name" style="font-size:0.8rem;color:var(--text-muted);margin-top:6px;"></div>
+              </div>
+              <button type="submit" class="btn-save"><i class="fa-solid fa-floppy-disk"></i> Simpan ke Katalog</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Table List -->
+        <div class="admin-card">
+          <div class="admin-card-header">
+            <h3><i class="fa-solid fa-list"></i> Daftar Katalog Aktif</h3>
+            <button class="btn-sm" id="btn-reset-db"><i class="fa-solid fa-rotate-left"></i> Reset Default</button>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Gambar</th>
+                  <th>Produk</th>
+                  <th>Kategori</th>
+                  <th>Harga</th>
+                  <th style="text-align:center;">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="admin-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fa-solid fa-gem"></i><span>ETNO<span class="highlight">CRAFT</span></span></div>
+          <p class="footer-tagline">Melestarikan warisan budaya Papua melalui kerajinan tangan autentik yang dibuat dengan penuh cinta.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="koleksi.html">Koleksi Produk</a></li>
+            <li><a href="sejarah.html">Sejarah</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="koleksi.html?cat=Tas">Tas (Noken)</a></li>
+            <li><a href="koleksi.html?cat=Aksesoris">Aksesoris Adat</a></li>
+            <li><a href="koleksi.html?cat=Perhiasan">Perhiasan</a></li>
+            <li><a href="koleksi.html?cat=Pajangan">Pajangan</a></li>
+            <li><a href="koleksi.html?cat=Alat Musik">Alat Musik</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">📍 Jayapura, Papua</a></li>
+            <li><a href="#">📞 +62 812-3456-7890</a></li>
+            <li><a href="#">✉️ info@etnocraft.id</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <strong>EtnoCraft</strong>. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check" id="toast-icon"></i>
+    <span id="toast-msg">Notifikasi</span>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
